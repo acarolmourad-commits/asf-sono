@@ -2,74 +2,103 @@
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ASF Sono — ASF</title>
-<meta name="description" content="Rastreador de sono e recuperação para performance no surf">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ASF Sono — descanso também faz parte do surf</title>
+<meta name="description" content="Acompanhe seu descanso, registre suas noites e observe sua rotina de sono com o ASF Sono.">
 <link rel="canonical" href="https://acarolmourad-commits.github.io/asf-sono/">
-<style>
-:root{--rosa:#ff4d8d;--roxo:#7b2ff7;--areia:#fff5ec;--mar:#00c2cb}
-*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',system-ui,sans-serif}
-body{background:linear-gradient(160deg,#fff5ec,#ffe3f1 60%,#e0f7fa);min-height:100vh;color:#333}
-header{background:linear-gradient(90deg,var(--rosa),var(--roxo));color:#fff;padding:2rem 1rem;text-align:center}
-header h1{font-size:2rem} header p{opacity:.9;margin-top:.4rem}
-nav{display:flex;flex-wrap:wrap;gap:.4rem;justify-content:center;padding:.8rem;background:#fff;box-shadow:0 2px 8px #0001;position:sticky;top:0;z-index:10}
-nav a{background:var(--areia);border:1px solid #ffd3e6;color:#c2185b;padding:.3rem .7rem;border-radius:20px;font-size:.78rem;text-decoration:none}
-main{max-width:760px;margin:1.5rem auto;padding:0 1rem}
-.card{background:#fff;border-radius:16px;padding:1.4rem;box-shadow:0 4px 16px #7b2ff720;margin-bottom:1.2rem}
-.card h2{color:var(--roxo);margin-bottom:.6rem;font-size:1.2rem}
-button{background:linear-gradient(90deg,var(--rosa),var(--roxo));color:#fff;border:none;padding:.6rem 1.2rem;border-radius:24px;font-size:1rem;cursor:pointer;margin:.2rem 0}
-input,select,textarea{padding:.5rem;border:1px solid #ddd;border-radius:10px;width:100%;margin:.3rem 0;font-size:1rem}
-.xp{position:fixed;bottom:1rem;right:1rem;background:#fff;border:2px solid var(--rosa);border-radius:24px;padding:.4rem 1rem;font-weight:bold;color:var(--roxo);box-shadow:0 4px 12px #0002}
-footer{text-align:center;padding:2rem;font-size:.8rem;color:#888}
-</style>
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebApplication","name":"ASF Sono","url":"https://acarolmourad-commits.github.io/asf-sono/","applicationCategory":"SportsApplication","operatingSystem":"Web","inLanguage":"pt-BR","isPartOf":{"@type":"WebSite","name":"ASF — Associação Surf Feminino","url":"https://acarolmourad-commits.github.io/asf-app/"}}
-</script>
-
-<!-- SEO Padrão Google (complemento) -->
-<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
-<meta name="googlebot" content="index, follow">
-<meta name="author" content="ASF — Associação de Surf Feminino">
-<meta name="language" content="pt-BR">
-<meta name="theme-color" content="#ff4d8d">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#26334f">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ASF — Associação de Surf Feminino">
-<meta property="og:title" content="ASF Sono — ASF">
-<meta property="og:description" content="Rastreador de sono e recuperação para performance no surf">
+<meta property="og:title" content="ASF Sono — descanso também faz parte do surf">
+<meta property="og:description" content="Um espaço simples para acompanhar sua rotina de descanso e recuperação.">
 <meta property="og:url" content="https://acarolmourad-commits.github.io/asf-sono/">
 <meta property="og:locale" content="pt_BR">
-<meta name="twitter:title" content="ASF Sono — ASF">
-<meta name="twitter:description" content="Rastreador de sono e recuperação para performance no surf">
-<meta property="og:image" content="https://acarolmourad-commits.github.io/thumbnails/asf-sono.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://acarolmourad-commits.github.io/thumbnails/asf-sono.jpg">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1643806355443576" crossorigin="anonymous"></script>
-  <link rel="stylesheet" href="https://acarolmourad-commits.github.io/asf-app/asf-site-redesign.css">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="https://acarolmourad-commits.github.io/asf-app/asf-site-redesign.css">
+<style>
+:root{color-scheme:light;--night:#26334f;--deep:#394969;--lav:#a99bd4;--mist:#edf0fa;--peach:#f5d9c9;--ink:#263047;--muted:#69738a;--paper:#fff;--line:#e5e8f0;--good:#477b70}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:linear-gradient(160deg,#f7f6fb 0%,#eef1f8 52%,#f9f1ed 100%);color:var(--ink);font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.55}
+header{padding:clamp(2.5rem,7vw,5rem) 1.25rem 3.5rem;background:radial-gradient(ellipse at 80% 0%,#68769a 0,transparent 42%),linear-gradient(135deg,#202b45,#394968 65%,#706b8d);color:white;text-align:center}
+.hero{max-width:850px;margin:auto}.eyebrow{text-transform:uppercase;letter-spacing:.16em;font-size:.72rem;font-weight:750;color:#d8d5ed}.hero h1{font-size:clamp(2.2rem,7vw,4rem);line-height:1.04;margin:.7rem 0}.hero p{max-width:610px;margin:0 auto;color:#e5e8f2;font-size:1.05rem}
+nav{display:flex;justify-content:center;gap:.5rem;flex-wrap:wrap;padding:.8rem 1rem;background:#ffffffed;backdrop-filter:blur(12px);position:sticky;top:0;z-index:5;border-bottom:1px solid var(--line)}
+nav a{color:var(--deep);text-decoration:none;font-size:.85rem;font-weight:650;padding:.45rem .8rem;border-radius:30px}nav a:hover,nav a:focus-visible{background:var(--mist);outline:2px solid #a99bd4}
+main{width:min(920px,100% - 2rem);margin:2rem auto 4rem}.intro{margin:0 0 1.3rem;color:var(--muted)}
+.panel{background:var(--paper);border:1px solid #e8e9f1;border-radius:22px;padding:clamp(1.1rem,3vw,1.7rem);margin:1rem 0;box-shadow:0 12px 35px #28334f0b}
+.panel h2{font-size:1.2rem;margin:0 0 .45rem;color:var(--night)}.sub{color:var(--muted);font-size:.92rem;margin:.2rem 0 1rem}
+.formgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.9rem}.field label{display:block;font-weight:700;font-size:.88rem;margin-bottom:.35rem}.field input,.field select{width:100%;border:1px solid #d9deea;border-radius:12px;padding:.8rem;background:#fff;color:var(--ink);font:inherit}.field input:focus,.field select:focus{outline:3px solid #c9c2e5;border-color:#7770a3}
+.actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}.btn{border:0;border-radius:30px;padding:.75rem 1.2rem;background:var(--night);color:white;font:inherit;font-weight:750;cursor:pointer}.btn.secondary{background:var(--mist);color:var(--night);border:1px solid #dfe2ef}.btn:focus-visible{outline:3px solid #a99bd4;outline-offset:3px}.note{font-size:.82rem;color:var(--muted);margin-top:.8rem}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.7rem;margin:1rem 0}.stat{background:#f5f6fb;border-radius:16px;padding:1rem}.stat strong{display:block;font-size:1.5rem;color:var(--night);font-variant-numeric:tabular-nums}.stat span{font-size:.78rem;color:var(--muted)}
+.week{display:grid;gap:.75rem}.day{display:grid;grid-template-columns:78px 1fr 54px;align-items:center;gap:.7rem;font-size:.82rem}.track{height:12px;background:#eef0f6;border-radius:20px;overflow:hidden}.bar{height:100%;border-radius:20px;background:linear-gradient(90deg,#8c83b7,#c5b5d9)}.day b{text-align:right;font-variant-numeric:tabular-nums}
+.message{padding:.9rem 1rem;border-radius:14px;background:#f2f4fa;color:var(--deep);margin-top:1rem}.history{display:grid;gap:.5rem}.entry{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem .85rem;border:1px solid var(--line);border-radius:13px}.entry small{display:block;color:var(--muted)}.delete{border:0;background:transparent;color:#8a5264;padding:.4rem .6rem;cursor:pointer;border-radius:8px}.delete:hover{background:#fbf0f3}
+.xp{position:fixed;right:1rem;bottom:1rem;background:white;border:1px solid #dcddec;border-radius:30px;padding:.55rem 1rem;box-shadow:0 6px 24px #202b4520;color:var(--night);font-weight:800;z-index:4}
+.info{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem}.info article{background:#f7f7fb;border-radius:15px;padding:1rem}.info h3{margin:0 0 .35rem;font-size:1rem;color:var(--deep)}.info p{margin:0;color:var(--muted);font-size:.9rem}
+footer{text-align:center;padding:2rem 1rem;color:var(--muted);font-size:.82rem}footer a{color:var(--deep)}
+@media(max-width:580px){.formgrid,.info{grid-template-columns:1fr}.stats{gap:.45rem}.stat{padding:.75rem}.stat strong{font-size:1.25rem}.day{grid-template-columns:65px 1fr 46px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+</style>
 </head>
 <body>
-<header><h1>😴 ASF Sono</h1><p>Rastreador de sono e recuperação para performance no surf</p></header>
-
+<header><div class="hero"><div class="eyebrow">Associação de Surf Feminino</div><h1>🌙 ASF Sono</h1><p>O descanso também faz parte da sua relação com o mar. Registre suas noites, observe seus padrões e cuide da sua recuperação sem cobranças.</p></div></header>
+<nav aria-label="Navegação principal"><a href="#registro">Registrar noite</a><a href="#semana">Minha semana</a><a href="#historico">Histórico</a><a href="#cuidado">Sono e cuidado</a></nav>
 <main>
-<div class="card"><h2>😴 Como dormiu essa noite?</h2>
-<label>Horas de sono</label><input id="h" type="number" placeholder="8">
-<label>Qualidade</label><select id="q"><option>😴 Profundo</option><option>😐 Ok</option><option>😵 Ruim</option></select>
-<button onclick="reg()">Registrar (+5 XP)</button></div>
-<div class="card"><h2>📊 Sua semana</h2><div id="graf"></div><p id="msg" style="margin-top:.6rem;font-weight:bold"></p></div>
-<div class="card"><h2>🌙 Sono = performance</h2><p>Sessão de amanhecer só vale a pena com sono em dia. Combine com <a href='https://acarolmourad-commits.github.io/asf-bemestar/'>ASF Bem-estar</a> e <a href='https://acarolmourad-commits.github.io/asf-goldenhour/'>Golden Hour</a>.</p></div>
-<div class="card"><h2>🌐 Ecossistema ASF</h2><p>Ganhe XP aqui e veja seu progresso no <a href="https://acarolmourad-commits.github.io/asf-ranking/">ASF Ranking</a>. Explore tudo no <a href="https://acarolmourad-commits.github.io/">Hub ASF</a>.</p></div>
+<p class="intro">Um diário pessoal e simples. Os registros ficam salvos neste dispositivo e podem ajudar você a perceber tendências na sua rotina.</p>
+<section class="panel" id="registro"><h2>🌜 Como foi sua noite?</h2><p class="sub">Preencha ao acordar. Você pode registrar uma noite por vez.</p>
+<div class="formgrid">
+<div class="field"><label for="date">Data da noite</label><input id="date" type="date" required></div>
+<div class="field"><label for="hours">Tempo de sono (horas)</label><input id="hours" type="number" min="0.5" max="24" step="0.5" placeholder="Ex.: 7.5" required></div>
+<div class="field"><label for="quality">Como você avalia a qualidade?</label><select id="quality"><option value="Boa">😌 Boa</option><option value="Regular">🙂 Regular</option><option value="Difícil">😵 Difícil</option></select></div>
+<div class="field"><label for="feeling">Como acordou?</label><select id="feeling"><option value="Descansada">✨ Descansada</option><option value="Mais ou menos">🌤️ Mais ou menos</option><option value="Cansada">🌧️ Cansada</option></select></div>
+</div><div class="actions"><button class="btn" id="save">Salvar registro · +5 XP</button><button class="btn secondary" id="clear" type="button">Limpar campos</button></div><p class="note">Registre com honestidade, sem buscar uma pontuação perfeita. Salvar novamente a mesma data atualiza o registro daquele dia.</p><p id="feedback" class="message" role="status" aria-live="polite" hidden></p></section>
+<section class="panel" id="semana"><h2>📈 Sua semana</h2><p class="sub">Visão dos últimos sete dias registrados no calendário.</p><div class="stats"><div class="stat"><strong id="avg">—</strong><span>Média de horas</span></div><div class="stat"><strong id="count">0/7</strong><span>Noites registradas</span></div><div class="stat"><strong id="qualityAvg">—</strong><span>Qualidade mais comum</span></div></div><div class="week" id="chart" aria-label="Gráfico de horas dormidas nos últimos sete dias"></div><div class="message" id="insight">Seus registros aparecerão aqui. Cada rotina é individual.</div></section>
+<section class="panel" id="historico"><h2>🗓️ Histórico recente</h2><p class="sub">Seus últimos registros, do mais recente ao mais antigo.</p><div class="history" id="history"></div><p class="note">Os dados são armazenados localmente no navegador deste dispositivo.</p></section>
+<section class="panel" id="cuidado"><h2>💜 Sono também é cuidado</h2><div class="info">
+<article><h3>Respeite seu ritmo</h3><p>Horários regulares e um ambiente confortável podem favorecer uma rotina de descanso.</p></article>
+<article><h3>Observe, sem se cobrar</h3><p>Uma noite isolada não define sua recuperação. Procure perceber padrões ao longo do tempo.</p></article>
+<article><h3>Planeje com consciência</h3><p>Considere como você está se sentindo antes de treinar ou entrar no mar. Não use este diário como liberação para atividades.</p></article>
+<article><h3>Peça apoio quando precisar</h3><p>Se dificuldades para dormir forem frequentes ou afetarem seu dia, converse com um profissional de saúde.</p></article>
+</div><p class="note">Este recurso é um diário de hábitos e não é ferramenta de diagnóstico, tratamento ou avaliação clínica. Não substitui orientação profissional.</p></section>
+<section class="panel"><h2>🌊 Conecte-se ao ecossistema ASF</h2><p class="sub">Bem-estar também se constrói em comunidade.</p><p><a href="https://asf.surf/">ASF — Associação de Surf Feminino</a> · <a href="https://acarolmourad-commits.github.io/asf-mental/">ASF Mental</a> · <a href="https://acarolmourad-commits.github.io/asf-respira/">ASF Respira</a> · <a href="https://acarolmourad-commits.github.io/asf-app/">App ASF</a></p></section>
 </main>
-<div class="xp">⭐ XP: <span id="xp">0</span></div>
-<footer>ASF — Associação de Surf Feminino · <a href="https://acarolmourad-commits.github.io/asf-app/">asf-app</a></footer>
+<div class="xp" aria-live="polite">⭐ XP <span id="xp">0</span></div>
+<footer>ASF — Associação de Surf Feminino<br><a href="https://acarolmourad-commits.github.io/asf-app/privacidade.html">Privacidade</a> · <a href="https://acarolmourad-commits.github.io/asf-app/cookies.html">Cookies</a> · <a href="https://acarolmourad-commits.github.io/asf-app/termos-de-uso.html">Termos</a></footer>
 <script>
-const XP=()=>parseInt(localStorage.getItem('asf_xp')||'0');
-function addXP(n){localStorage.setItem('asf_xp',XP()+n);document.getElementById('xp').textContent=XP();}
-document.getElementById('xp').textContent=XP();
-function render(){const l=JSON.parse(localStorage.getItem('asf_sono')||'[]');document.getElementById('graf').innerHTML=l.length?l.slice(-7).map(x=>`<div style="display:flex;align-items:center;gap:.5rem;margin:.3rem 0"><span style="width:70px;font-size:.75rem">${x.d}</span><div style="height:18px;border-radius:9px;background:linear-gradient(90deg,var(--roxo),var(--mar));width:${Math.min(x.h,10)*10}%"></div><b>${x.h}h</b></div>`).join(''):'Sem registros ainda.';const ult=l.slice(-7);if(ult.length>=3){const m=ult.reduce((a,x)=>a+x.h,0)/ult.length;document.getElementById('msg').textContent=m>=7?'💜 Média ótima ('+m.toFixed(1)+'h)! Corpo pronto pro mar.':'⚠️ Média de '+m.toFixed(1)+'h — durma mais pra render no surf.';}}window.reg=()=>{const h=parseFloat(document.getElementById('h').value);if(!h)return;const l=JSON.parse(localStorage.getItem('asf_sono')||'[]');l.push({h,q:document.getElementById('q').value,d:new Date().toLocaleDateString('pt-BR',{weekday:'short'})});localStorage.setItem('asf_sono',JSON.stringify(l));render();addXP(5);};render();
+(()=>{'use strict';
+const KEY='asf_sono',XPKEY='asf_xp', $=id=>document.getElementById(id);
+const today=()=>{const d=new Date();return [d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-')};
+const read=()=>{try{const v=JSON.parse(localStorage.getItem(KEY)||'[]');return Array.isArray(v)?v.filter(x=>x&&/^\d{4}-\d{2}-\d{2}$/.test(x.d)&&Number.isFinite(Number(x.h))):[]}catch{return []}};
+const xp=()=>Number(localStorage.getItem(XPKEY)||0)||0;
+const showXP=()=>{$('xp').textContent=xp()};
+const dateLabel=s=>new Date(s+'T12:00:00').toLocaleDateString('pt-BR',{day:'2-digit',month:'short'});
+const safe=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function render(){
+ const all=read().sort((a,b)=>a.d.localeCompare(b.d)), map=new Map(all.map(x=>[x.d,x]));
+ const dates=Array.from({length:7},(_,i)=>{const d=new Date();d.setDate(d.getDate()-(6-i));return [d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-')});
+ const week=dates.map(d=>map.get(d)).filter(Boolean), avg=week.length?week.reduce((s,x)=>s+Number(x.h),0)/week.length:null;
+ $('avg').textContent=avg===null?'—':avg.toFixed(1).replace('.',',')+'h';$('count').textContent=week.length+'/7';
+ const freq={};week.forEach(x=>freq[x.q]=(freq[x.q]||0)+1);
+ $('qualityAvg').textContent=Object.keys(freq).length?Object.keys(freq).sort((a,b)=>freq[b]-freq[a])[0]:'—';
+ $('chart').innerHTML=dates.map(d=>{const x=map.get(d),h=x?Number(x.h):0;return '<div class="day"><span>'+dateLabel(d)+'</span><div class="track"><div class="bar" style="width:'+Math.min(100,h/12*100)+'%"></div></div><b>'+(x?h+'h':'—')+'</b></div>'}).join('');
+ $('insight').textContent=!week.length?'Seus registros aparecerão aqui. Cada rotina é individual.':week.length<3?'Você já começou! Continue registrando para observar sua semana com mais contexto.':avg>=7?'Você registrou uma média de '+avg.toFixed(1).replace('.',',')+' horas nas noites acompanhadas. Observe também como se sente ao acordar.':'Sua média registrada foi de '+avg.toFixed(1).replace('.',',')+' horas. Vale observar como esse padrão se relaciona com sua disposição, sem transformar o número em cobrança.';
+ const recent=all.slice().reverse().slice(0,14);
+ $('history').innerHTML=recent.length?recent.map(x=>'<div class="entry"><div><strong>'+dateLabel(x.d)+'</strong><small>'+safe(x.q||'Sem avaliação')+' · '+safe(x.feeling||'')+'</small></div><strong>'+Number(x.h)+'h</strong><button class="delete" data-del="'+x.d+'" aria-label="Excluir registro de '+dateLabel(x.d)+'">Excluir</button></div>').join(''):'<p class="sub">Nenhum registro por enquanto.</p>';
+ showXP();
+}
+$('date').value=today();
+$('save').addEventListener('click',()=>{
+ const d=$('date').value,h=Number($('hours').value);
+ if(!d||!Number.isFinite(h)||h<.5||h>24){$('feedback').hidden=false;$('feedback').textContent='Informe uma data e um tempo entre 0,5 e 24 horas.';return}
+ const all=read(),exists=all.some(x=>x.d===d);
+ const record={d,h,q:$('quality').value,feeling:$('feeling').value};
+ const next=all.filter(x=>x.d!==d);next.push(record);next.sort((a,b)=>a.d.localeCompare(b.d));localStorage.setItem(KEY,JSON.stringify(next));
+ if(!exists){localStorage.setItem(XPKEY,String(xp()+5))}
+ $('feedback').hidden=false;$('feedback').textContent=exists?'Registro atualizado. Seu histórico foi preservado.':'Noite registrada! Você ganhou 5 XP.';render();
+});
+$('clear').addEventListener('click',()=>{$('date').value=today();$('hours').value='';$('quality').selectedIndex=0;$('feeling').selectedIndex=0;$('feedback').hidden=true});
+$('history').addEventListener('click',e=>{const b=e.target.closest('[data-del]');if(!b)return;const d=b.dataset.del;if(!confirm('Excluir o registro de '+dateLabel(d)+'?'))return;localStorage.setItem(KEY,JSON.stringify(read().filter(x=>x.d!==d)));render()});
+render();
+})();
 </script>
-<footer style="text-align:center;padding:18px 12px;font-size:12px;color:#567;background:transparent">ASF — Associação de Surf Feminino · <a href="https://acarolmourad-commits.github.io/asf-app/privacidade.html" style="color:#00A8CC">Privacidade</a> · <a href="https://acarolmourad-commits.github.io/asf-app/cookies.html" style="color:#00A8CC">Cookies</a> · <a href="https://acarolmourad-commits.github.io/asf-app/termos-de-uso.html" style="color:#00A8CC">Termos</a></footer>
 <script src="https://acarolmourad-commits.github.io/asf-app/asf-network.js" defer></script>
-  <script src="https://acarolmourad-commits.github.io/asf-app/asf-redesign.js" defer></script>
-</body>
-</html>
+<script src="https://acarolmourad-commits.github.io/asf-app/asf-redesign.js" defer></script>
+</body></html>
