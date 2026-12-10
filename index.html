@@ -15,7 +15,6 @@
 <meta property="og:url" content="https://sono.asf.surf/">
 <meta property="og:locale" content="pt_BR">
 <meta name="twitter:card" content="summary">
-<link rel="stylesheet" href="https://acarolmourad-commits.github.io/asf-app/asf-site-redesign.css">
 <style>
 :root{color-scheme:light;--night:#26334f;--deep:#394969;--lav:#a99bd4;--mist:#edf0fa;--peach:#f5d9c9;--ink:#263047;--muted:#69738a;--paper:#fff;--line:#e5e8f0;--good:#477b70}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:linear-gradient(160deg,#f7f6fb 0%,#eef1f8 52%,#f9f1ed 100%);color:var(--ink);font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.55}
@@ -37,8 +36,10 @@ footer{text-align:center;padding:2rem 1rem;color:var(--muted);font-size:.82rem}f
 @media(max-width:580px){.formgrid,.info{grid-template-columns:1fr}.stats{gap:.45rem}.stat{padding:.75rem}.stat strong{font-size:1.25rem}.day{grid-template-columns:65px 1fr 46px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
 </style>
+<link rel="stylesheet" href="https://asf.surf/asf-standard.css?v=20261209">
+<script src="https://asf.surf/asf-standard.js?v=20261209" defer></script>
 </head>
-<body>
+<body class="asf-standard" data-asf-layout="app" data-asf-theme="20261209" data-asf-app="sono">
 <header><div class="hero"><div class="eyebrow">Associação de Surf Feminino</div><h1>🌙 ASF Sono</h1><p>O descanso também faz parte da sua relação com o mar. Registre suas noites, observe seus padrões e cuide da sua recuperação sem cobranças.</p></div></header>
 <nav aria-label="Navegação principal"><a href="#registro">Registrar noite</a><a href="#semana">Minha semana</a><a href="#historico">Histórico</a><a href="#cuidado">Sono e cuidado</a></nav>
 <main>
@@ -100,5 +101,4 @@ render();
 })();
 </script>
 <script src="https://acarolmourad-commits.github.io/asf-app/asf-network.js" defer></script>
-<script src="https://acarolmourad-commits.github.io/asf-app/asf-redesign.js" defer></script>
 </body></html>
